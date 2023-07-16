@@ -53,8 +53,23 @@ The Options of the Row You Are In
 * **Strum to Focus**: The row on which the camera will focus.
 * **Character to Focus**: The Character on which the Camera will focus.
 * Clear Events: It will delete all events in this section.
+* Clear Section: Will delete all Section Notes.
+* Copy Section: Copy all Section Notes.
+* Paste Section: It will paste all the Notes in the Section.
+* Set Last Section: It will place the Distance from the Current Section to the Last Copied Section in the designated Cells.
+* Paste Last Section: It will paste the Section Notes from the Section that is so many sections away from the Current Section according to the Right Cell.
+* Mirror Section: Section Notes will be reversed.
+* Notes from all rows will be synchronized.
 ***
 **Current Strum Section**
 * Change Alt: Characters in this row will use their alternate animations in this section.
 * **Strum Keys**: Number of Keys in this Section.
 * **Change Keys**: The Row will change the Number of Keys in this Section.
+* Clear Strum Section: Will delete the Row Notes in this Section.
+* Paste Last Strum: It will paste the Notes of the Section that is at a distance from the Current Section according to the First Cell Right of the Row according to the Second Cell Right.
+* Swap Strum: The Notes of the current Row will switch Rows with those of the Row marked by the Right Cell.
+* Mirror Strum: Row Notes in the Current Section will be Inverted.
+* **Change Characters to Sing**: Will change the Characters that will sing this Row in this Section.
+* **Character List**: The list of the Characters of the song.
+* **Add Char**: Add the Chosen Character to sing this row.
+* **Del Char**: Remove the Chosen Character from singing this row.
