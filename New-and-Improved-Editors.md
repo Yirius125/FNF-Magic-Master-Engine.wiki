@@ -119,3 +119,9 @@ Selected Event Options
 * R: Go to the Top of the Section.
 * R + Shift: Go to the Beginning of the Song.
 * R + Control: Reset the Note Size.
+## Character Editor
+![Character Editor](https://github.com/Yirius125/FNF-Magic-Master-Engine-MAIN/blob/main/docs/img/MagicChars.PNG)
+## Stage Editor
+![Stage Editor](https://github.com/Yirius125/FNF-Magic-Master-Engine-MAIN/blob/main/docs/img/MagicStage.PNG)
+## XML Editor
+![XML Editor](https://github.com/Yirius125/FNF-Magic-Master-Engine-MAIN/blob/main/docs/img/MagicXML.PNG)
