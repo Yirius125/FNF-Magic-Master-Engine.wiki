@@ -59,7 +59,7 @@ The Options of the Row You Are In
 * Set Last Section: It will place the Distance from the Current Section to the Last Copied Section in the designated Cells.
 * Paste Last Section: It will paste the Section Notes from the Section that is so many sections away from the Current Section according to the Right Cell.
 * Mirror Section: Section Notes will be reversed.
-* Notes from all rows will be synchronized.
+* Synchronize Notes: Notes from all rows will be synchronized.
 ***
 **Current Strum Section**
 * Change Alt: Characters in this row will use their alternate animations in this section.
@@ -73,3 +73,24 @@ The Options of the Row You Are In
 * **Character List**: The list of the Characters of the song.
 * **Add Char**: Add the Chosen Character to sing this row.
 * **Del Char**: Remove the Chosen Character from singing this row.
+### [Note / Event]
+**Note**
+Selected Note Options
+* StrumTime: The Current Note StrumTime.
+* Note Length: The Current Note Length [This will determine if it is a Sustained Note].
+* **Note Hits**: The Current Note Hits [This will determine if the Note is MultiTap].
+* **Is (Not) Slide**: This will determine if the Notes are Slides.
+* **Note Presset**: The Current Note Presset.
+* **Event List**: List of Events Available for this Note (You can add the Selected Event with the Right Button).
+* **Current Event**: The List of Events that have the Note (You can Remove the Selected Event with the Right Button).
+* **Condition**: The Condition that will cause the Event to Execute. [OnHit, OnMiss, OnCreate]
+* _**Special Cells**_: Special Cells Will Appear Depending on the Event.
+***
+**Event**
+Selected Event Options
+* StrumTime: The Current Event StrumTime.
+* **Event List**: List of Events Available for this Event (You can add the Selected Event with the Right Button).
+* **Current Event**: The List of Events that have the Event (You can Remove the Selected Event with the Right Button).
+* **(Local/Global) Event**: It will determine whether the Event will be Used in this Chart or in All.
+* **Event (Active/Broke)**: It will determine if the Event is Active or not in this Chart.
+* _**Special Cells**_: Special Cells Will Appear Depending on the Event
