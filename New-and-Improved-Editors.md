@@ -94,3 +94,11 @@ Selected Event Options
 * **(Local/Global) Event**: It will determine whether the Event will be Used in this Chart or in All.
 * **Event (Active/Broke)**: It will determine if the Event is Active or not in this Chart.
 * _**Special Cells**_: Special Cells Will Appear Depending on the Event
+### > Buttons per Row <
+* Voices: Activate or Deactivate the Voices of this Row.
+* Playable: Will determine if this Row is Playable from Duel Mode.
+* HitSounds: Activate or Deactivate the HitSounds of the Row.
+### > New Buttons <
+* Add Strum Button: Add a New Row to the Chart.
+* Del Strum Button: Remove the current row from the chart.
+* Information Button: It will display a small wiki about the Editor from the Engine itself.
