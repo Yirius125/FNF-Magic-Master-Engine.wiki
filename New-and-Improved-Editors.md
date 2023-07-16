@@ -55,3 +55,6 @@ The Options of the Row You Are In
 * Clear Events: It will delete all events in this section.
 ***
 **Current Strum Section**
+* Change Alt: Characters in this row will use their alternate animations in this section.
+* **Strum Keys**: Number of Keys in this Section.
+* **Change Keys**: The Row will change the Number of Keys in this Section.
