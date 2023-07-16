@@ -1,4 +1,3 @@
-# New and Improved Menus
 Magic Master Engine has changed most of the basic menus and added some new ones. 
 Here I will show you them in more detail.
 ![Main Menu](https://github.com/Yirius125/FNF-Magic-Master-Engine-MAIN/blob/main/docs/img/MagicMain.PNG)
