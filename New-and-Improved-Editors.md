@@ -102,3 +102,20 @@ Selected Event Options
 * Add Strum Button: Add a New Row to the Chart.
 * Del Strum Button: Remove the current row from the chart.
 * Information Button: It will display a small wiki about the Editor from the Engine itself.
+### !! Shortcuts !!
+* Wheel Scroll: Move the Section One Step.
+* Wheel Scroll + Shift: Move the Section Half Step.
+* Wheel Scroll + Control: Change the Note Size.
+* Left Click on Selected Row: Place a Note.
+* Right Click on a Row: Select That Row.
+* E: Increase the Selected Note Length.
+* Q: Decrease the Selected Note Length.
+* E + Shift: Increase the Selected Note Hits.
+* E + Shift: Decrease the Selected Note Hits.
+* Left Arrow: Go to the Previous Section.
+* Right Arrow: Go to the Next Section.
+* Left Arrow + Shift: Go to the Previous Strum.
+* Right Arrow + Shift: Go to the Next Strum.
+* R: Go to the Top of the Section.
+* R + Shift: Go to the Beginning of the Song.
+* R + Control: Reset the Note Size.
