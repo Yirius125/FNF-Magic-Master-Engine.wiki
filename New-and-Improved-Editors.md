@@ -35,3 +35,23 @@ You can now Modify Characters from the Chart Editor.
 * _X, Y_: Character Position in X and Y
 * Size: The Character Scale.
 * Layout: The Current Layer of the Character.
+### [Section / Strum]
+**Current Strum**
+The Options of the Row You Are In
+* Send to Back: Move the Strum to the left.
+* Send to Front: Move the Strum to the right.
+* **Strum Keys**: The Number of Keys in the Row.
+* Note Style: The Style of the Notes.
+* **Character List**: The list of the Characters of the song.
+* **Add Char**: Add the Chosen Character to sing this row.
+* **Del Char**: Remove the Chosen Character from singing this row.
+***
+**General Section**
+* BPM: Beats Per Second.
+* Change BPM: Check if this Section will change the BPM.
+* Section Length (In Steps): Number of Steps in this Section.
+* **Strum to Focus**: The row on which the camera will focus.
+* **Character to Focus**: The Character on which the Camera will focus.
+* Clear Events: It will delete all events in this section.
+***
+**Current Strum Section**
