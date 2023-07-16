@@ -25,3 +25,13 @@ First we will talk about the Sections that the Right Menu has:
 ***
 **Characters**
 You can now Modify Characters from the Chart Editor.
+* Focus Current Character: The camera will focus on the Current Character.
+* Character List: Here will appear the List of the Characters of the Chart.
+* _Create Character_: You can add a New Character to the Stage.
+* _Delete Character_: You will delete the Current Character.
+* Character Name: Current Character Name.
+* Aspect: Character Appearance.
+* onRight?: Check if the Character is looking to the Right
+* _X, Y_: Character Position in X and Y
+* Size: The Character Scale.
+* Layout: The Current Layer of the Character.
