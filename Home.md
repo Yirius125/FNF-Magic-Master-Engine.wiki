@@ -1,2 +1,2 @@
-# Magic Master Engine WIKI
+# Welcome to MAGIC!!
 ![Title](https://github.com/Yirius125/FNF-Magic-Master-Engine-MAIN/blob/main/docs/img/MagicTitle.jpg)
